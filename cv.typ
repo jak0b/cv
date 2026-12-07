@@ -1,5 +1,5 @@
 #import "@preview/datify:1.3.0": custom-date-format
-#import "@preview/neat-cv:1.2.0": cv, cv-with-side, entry, contact-info, social-links
+#import "@preview/neat-cv:1.3.0": cv, cv-with-side, entry, contact-info, social-links
 
 #let render-cv(lang: "en", picture: "true", commit: none) = {
   assert(lang in ("en", "de"), message: "Supported CV languages: en, de")
